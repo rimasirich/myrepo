@@ -1,3 +1,3 @@
 # test-repo
 
-change to test pull
+change to test push
