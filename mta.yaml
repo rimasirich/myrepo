@@ -1,3 +1,8 @@
-ID: test-repo
+ID: mta4
 _schema-version: '2.1'
 version: 0.0.1
+
+modules:
+ - name: sapui5
+   type: html5
+   path: sapui5
