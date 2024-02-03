@@ -1,3 +1,3 @@
 # test-repo
 
-change to check push to the repo in SP7 Patch0
+change to check push to the repo with disabled 3 party cookies
